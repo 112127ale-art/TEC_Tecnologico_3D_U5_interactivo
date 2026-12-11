@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tecnológico de Jocotitlán 3D · Maqueta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div id="panel">
+  <h1 id="tituloPanel" title="Mostrar / ocultar el panel">
+    <span class="logo">🏫</span> Tec de Jocotitlán <span class="flecha">▼</span>
+  </h1>
+  <div id="contenidoPanel">
+    <div class="sub">Maqueta interactiva 3D Graficación U5</div>
+    <div class="ayuda">
+      <div><b>Click izq.</b> arrastrar → rotar</div>
+      <div><b>Click der.</b> arrastrar → mover</div>
+      <div><b>Flechas</b> → mover el mapa (Shift = rápido)</div>
+      <div><b>Graficación</b> 5°   </div>
+    </div>
+    <div class="fila">
+      <button id="bCenital" class="ancho">🛰️ Cenital (1)</button>
+      <button id="bCaminar" class="ancho">🚶 Recorrer campus (V)</button>
+      <button id="bNoche" class="ancho">🌙 Noche (N)</button>
+      <button id="bAtardecer" class="ancho">🌅 Atardecer (P)</button>
+      <button id="bNieve" class="ancho">❄️ Nevada (J)</button>
+      <button id="bLluvia" class="ancho">🌧️ Lluvia (K)</button>
+      <button id="bEtq" class="activo">🏷️ Etiquetas (L)</button>
+      <button id="bNubes" class="activo">☁️ Nubes (C)</button>
+      <button id="bOrbita">🔄 Girar (O)</button>
+      <button id="bReset">↺ Reset (R)</button>
+    </div>
+  </div>
+</div>
+
+<div id="edificios">
+  <h2 id="tituloEdificios" title="Mostrar / ocultar los nombres">🏢 Edificios <span class="flecha">▼</span></h2>
+  <div id="listaEdificios"></div>
+</div>
+<div id="infoEdificio">
+  <button id="infoCerrar" title="Cerrar">✕</button>
+  <h3><span id="infoPunto"></span><span id="infoNombre"></span></h3>
+  <p id="infoTexto"></p>
+  <ul id="infoDatos"></ul>
+</div>
+<div id="mira"></div>
+<div id="guiaCaminar">🚶 <b>Clic</b> = avanzar · <b>mantén clic</b> = caminar · <b>arrastra</b> = mirar · <b>W A S D</b> · <b>Esc</b> = salir</div>
+<div id="aviso"></div>
+<div id="pie"> ✦ LEX ✦ </div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
